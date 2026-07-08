@@ -1,0 +1,16 @@
+==== 資安掃描報告 ====
+
+🌐 發現的頁面：
+http://127.0.0.1:5000
+http://127.0.0.1:5000/
+http://127.0.0.1:5000/login
+http://127.0.0.1:5000/phish
+http://127.0.0.1:5000/security
+http://127.0.0.1:5000/xss
+
+🧪 發現的表單：
+
+頁面: http://127.0.0.1:5000/phish
+Action: None
+Method: POST
+Inputs: ['username', 'password']
